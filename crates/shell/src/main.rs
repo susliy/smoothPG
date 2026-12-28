@@ -1,3 +1,4 @@
+#![allow(dead_code, unused_imports)] // updates are switched off in this build
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 mod acts;
 mod app;
